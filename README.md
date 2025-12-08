@@ -23,7 +23,7 @@ Add this [bot](https://discord.com/oauth2/authorize?client_id=140625774617271100
 
 To use it correctly to strengthen your anti-spoofing methods follow this website
 
-🌐 Website https://gabjeksuper.github.io/fiveguard-configuration/#anti-spoof
+🌐 Website https://gabjeksuper.gitbook.io/fiveguard-configuration/anti-spoof/anti-spoof
 
 
 # Want More?
