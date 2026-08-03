@@ -41,4 +41,4 @@ It was not created by Fiveguard itself, but by a community member, gabjeksuper, 
 
 
 ### Others
-<small>You can enhance your server's anti-spoofing security by adding the bot found in this [GitHub repository](https://github.com/gabjeksuper/fiveguard-verification-bot).</small>
+<small>**Lost your ban data?** If you need to easily recover, backup, and restore your wiped ban databases directly from Discord webhooks, check out my other tool: the [Fiveguard Bans Restore Bot](https://github.com/gabjeksuper/fiveguard-bans-restore-bot)!</small>
