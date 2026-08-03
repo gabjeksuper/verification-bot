@@ -39,6 +39,7 @@ This free bot has been brought to you by the one and only unique FiveM anticheat
 
 It was not created by Fiveguard itself, but by a community member, gabjeksuper, and has nothing to do with it.
 
+---
 
 ### Others
 <small>**Lost your ban data?** If you need to easily recover, backup, and restore your wiped ban databases directly from Discord webhooks, check out my other tool: the [Fiveguard Bans Restore Bot](https://github.com/gabjeksuper/fiveguard-bans-restore-bot)!</small>
