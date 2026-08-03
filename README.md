@@ -2,7 +2,7 @@
 A free, self-hosted verification bot for community use/to improve your FiveM server's anti-spoofing protections
 
 
-# What is does
+# What it does
 
 - Posts a clean verify panel (embed + button) to your chosen channel
 - Allows administrators to modify that panel in real time
@@ -23,7 +23,7 @@ Add this [bot](https://discord.com/oauth2/authorize?client_id=140625774617271100
 
 To use it correctly to strengthen your anti-spoofing methods follow this website
 
-🌐 Website https://gabjeksuper.gitbook.io/fiveguard-configuration/anti-spoof/anti-spoof
+🌐 Website Doc https://gabjeksuper.gitbook.io/fiveguard-configuration/anti-spoof/anti-spoof
 
 
 # Want More?
