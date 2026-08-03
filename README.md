@@ -38,3 +38,7 @@ Want to rent a custom bot, tailored to your server and needs? 100% functional? S
 This free bot has been brought to you by the one and only unique FiveM anticheat, [fiveguard.net](https://fiveguard.net/). Join the [Fiveguard Discord](https://www.discord.gg/fiveguard) now. 
 
 It was not created by Fiveguard itself, but by a community member, gabjeksuper, and has nothing to do with it.
+
+
+### Others
+<small>You can enhance your server's anti-spoofing security by adding the bot found in this [GitHub repository](https://github.com/gabjeksuper/fiveguard-verification-bot).</small>
